@@ -1,1 +1,33 @@
-Welcome to the bookstore-cqrs-example wiki!
+##CQRS-bookstore Documentation
+
+###Goals and aim
+This is **not** a full-fledged CQRS-application. We have made quite a few simplifications and cut a lot of corners in order to be able to paint the bigger picture without too much code and complicated setup.
+
+This example application shows some ideas and implementation styles we have used when building CQRS/ES-systems for our clients. This includes:
+- REST-like API's for receiving commands/querying the system
+- Clear separation of the domain model and the data projections used for queries
+- Event-sourced aggregate roots
+- Handling of long-running processes using Sagas
+
+###Prerequisites
+In order to build and run the example application you need:
+- Java 7
+- Maven 3
+
+###Application use cases
+The application is a small bookstore where customers can buy books (one ore more at a time) and place orders. There is also an admin interface where the owner of the bookstore can capture orders and view the events in the application.
+
+Below follows a short description of what happens under the hood for each use case:
+- [Adding items to cart](Adding-Items-To-Cart)
+- [Provide order shipment details](Provide-Order-Shipment-Details)
+- [Changing book prices](Changing-Book-Prices)
+
+###Getting Started
+1. Clone the repository
+1. Run `mvn clean install`
+1. Start the application by running `java -jar application/target/application*.jar server application/dev.yml`
+
+###Design
+- [Project structure](Project-Structure)
+- [Domain model](Domain-Model)
+- [Technical choices and discussion](Technical-Choices-And-Discussion)
