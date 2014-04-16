@@ -28,7 +28,7 @@ Below follows a short description of each use case:
 1. Run `mvn clean install`
 1. Start the application by running `java -jar application/target/application*.jar server application/dev.yml`
 1. Run `se.citerus.cqrs.bookstore.application.TestDataImporter` to load sample data
-1. Access the application at [http://localhost:8080/index.html] and [http://localhost:8080/admin.html]
+1. Access the application at [http://localhost:8080/index.html](http://localhost:8080/index.html) and [http://localhost:8080/admin.html](http://localhost:8080/admin.html)
 
 ###Design
 - [Project structure](Project-Structure)
