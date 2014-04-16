@@ -1,5 +1,5 @@
 ## Modules
-The application is divided into a few Maven modules for separation and ease of understanding. Even though the application currently is deployed as a single server executable it is not a big task to separate for example the query part from the command part and deploy them as separate services.
+The application is divided into several Maven modules for separation and ease of understanding. Even though the application currently is deployed as a single server executable it should be a small task to separate for example the query part from the command part and deploy them as separate services.
 
 ### Application
 The application module is the entry point for the service. This is where the Dropwizard service is built and where the pieces from the other modules are put together to form an application.

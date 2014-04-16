@@ -1,7 +1,7 @@
 ## Story
 As a consumer I want to add items to the cart one at a time, so that I can continue browsing and add more items later.
 
-The different items are shown as two individual items in the cart.
+Different items are shown as individual lines in the cart.
 
 ### Acceptance criteria
 * The total price of the items in my cart so that I don't accidentally add more to the cart than I can afford.

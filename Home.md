@@ -15,10 +15,11 @@ In order to build and run the example application you need:
 - Maven 3
 
 ###Application use cases
-The application is a small bookstore where customers can buy books (one ore more at a time) and place orders. There is also an admin interface where the owner of the bookstore can capture orders and view the events in the application.
+The application is a small bookstore where customers can buy books (one ore more at a time) and place orders. There is also an admin interface where the owner of the bookstore can 'activate' orders and view the events in the application.
 
-Below follows a short description of what happens under the hood for each use case:
+Below follows a short description of each use case:
 - [Adding items to cart](Adding-Items-To-Cart)
+- [Removing items from cart](Removing-Items-From-Cart)
 - [Provide order shipment details](Provide-Order-Shipment-Details)
 - [Changing book prices](Changing-Book-Prices)
 
@@ -26,6 +27,8 @@ Below follows a short description of what happens under the hood for each use ca
 1. Clone the repository
 1. Run `mvn clean install`
 1. Start the application by running `java -jar application/target/application*.jar server application/dev.yml`
+1. Run `se.citerus.cqrs.bookstore.application.TestDataImporter` to load sample data
+1. Access the application at http://localhost:8080/index.html and http://localhost:8080/admin.html
 
 ###Design
 - [Project structure](Project-Structure)
