@@ -15,7 +15,7 @@ In order to build and run the example application you need:
 - Maven 3
 
 ###Application use cases
-The application is a small bookstore where customers can buy books (one ore more at a time) and place orders. There is also an admin interface where the owner of the bookstore can 'activate' orders and view the events in the application.
+The application is a small bookstore where customers can buy books. There is also an admin interface where the owner of the bookstore can 'activate' orders and view the events in the application.
 
 Below follows a short description of each use case:
 - [Adding items to cart](Adding-Items-To-Cart)
