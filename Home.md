@@ -12,7 +12,7 @@ This example application shows some ideas and implementation styles we have used
 ###Prerequisites
 In order to build and run the example application you need:
 - Java 7
-- Maven 3
+- Maven 3.x
 
 ###Application use cases
 The application is a small bookstore where customers can buy books. There is also an admin interface where the owner of the bookstore can 'activate' orders and view the events in the application.
