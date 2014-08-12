@@ -19,15 +19,22 @@ The application is a small bookstore where customers can buy books. There is als
 
 Below follows a short description of each use case:
 - [Adding items to cart](Adding-Items-To-Cart)
-- [Removing items from cart](Removing-Items-From-Cart)
 - [Provide order shipment details](Provide-Order-Shipment-Details)
 - [Changing book prices](Changing-Book-Prices)
 
 ###Getting Started
 1. Clone the repository
+
 1. Run `mvn clean install`
-1. Start the application by running `java -jar application/target/application*.jar server application/dev.yml`
-1. Run `se.citerus.cqrs.bookstore.application.TestDataImporter` to load sample data
+
+1. Start the application by running
+
+    `java -jar application/target/application-1.0-SNAPSHOT.jar server application/dev.yml`
+
+1. Load sample data into the application by running 
+
+    `mvn -pl application exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.application.TestDataImporter" -Dexec.classpathScope="test"`
+
 1. Access the application at [http://localhost:8080/index.html](http://localhost:8080/index.html) and [http://localhost:8080/admin.html](http://localhost:8080/admin.html)
 
 ###Design
