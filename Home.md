@@ -28,7 +28,7 @@ The application is a small bookstore where customers can buy books. There is als
 
 1. Start the product catalog service on port 8090 by running
 
-    `java -jar productcatalog-context/target/productcatalog-context-1.0-SNAPSHOT.jar server productcatalog-context/dev.yml`
+    `java -jar product-catalog-context/target/product-catalog-context-1.0-SNAPSHOT.jar server product-catalog-context/dev.yml`
 
 1. Start the shopping service on port 8080 by running
 
@@ -36,7 +36,7 @@ The application is a small bookstore where customers can buy books. There is als
 
 1. Load sample products into the catalog by running
 
-    `mvn -pl productcatalog-context exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.productcatalog.application.TestProductDataImporter" -Dexec.classpathScope="test"`
+    `mvn -pl product-catalog-context exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.productcatalog.application.TestProductDataImporter" -Dexec.classpathScope="test"`
 
 1. Load sample contracts into the order service by running 
 
