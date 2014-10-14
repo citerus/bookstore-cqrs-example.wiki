@@ -27,9 +27,17 @@ Below follows a short description of each use case:
 
 1. Run `mvn clean install`
 
-1. Start the application by running
+1. Start the order service on port 8070 by running
 
-    `java -jar application/target/application-1.0-SNAPSHOT.jar server application/dev.yml`
+    `java -jar order-context-parent/order-application/target/order-application-1.0-SNAPSHOT.jar server order-context-parent/order-application/dev.yml`
+
+1. Start the product catalog service on port 8090 by running
+
+    `java -jar productcatalog-context/target/productcatalog-context-1.0-SNAPSHOT.jar server productcatalog-context/dev.yml`
+
+1. Start the shopping service on port 8080 by running
+
+    `java -jar shopping-context/target/shopping-context-1.0-SNAPSHOT.jar server shopping-context/dev.yml`
 
 1. Load sample data into the application by running 
 
