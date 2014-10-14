@@ -46,5 +46,4 @@ The application is a small bookstore where customers can buy books. There is als
 
 ###Design
 - [Project structure](Project-Structure)
-- [Domain model](Domain-Model)
 - [Technical choices and discussion](Technical-Choices-And-Discussion)
