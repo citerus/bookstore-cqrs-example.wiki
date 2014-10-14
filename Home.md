@@ -42,7 +42,7 @@ The application is a small bookstore where customers can buy books. There is als
 
     `mvn -pl order-context-parent/order-application exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.ordercontext.application.TestContractDataImporter" -Dexec.classpathScope="test"`
 
-1. Access the application at [http://localhost:8080/index.html](http://localhost:8080/index.html) and [http://localhost:8080/admin.html](http://localhost:8080/admin.html)
+1. Access the bookstore web application at [http://localhost:8080/index.html](http://localhost:8080/index.html) and the order management admin interface at [http://localhost:8070/admin.html](http://localhost:8070/admin.html)
 
 ###Design
 - [Project structure](Project-Structure)
