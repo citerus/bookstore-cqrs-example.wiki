@@ -39,9 +39,13 @@ Below follows a short description of each use case:
 
     `java -jar shopping-context/target/shopping-context-1.0-SNAPSHOT.jar server shopping-context/dev.yml`
 
-1. Load sample data into the application by running 
+1. Load sample products into the catalog by running
 
-    `mvn -pl application exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.application.TestDataImporter" -Dexec.classpathScope="test"`
+    `mvn -pl productcatalog-context exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.productcatalog.application.TestProductDataImporter" -Dexec.classpathScope="test"`
+
+1. Load sample contracts into the order service by running 
+
+    `mvn -pl order-context-parent/order-application exec:java -Dexec.mainClass="se.citerus.cqrs.bookstore.ordercontext.application.TestContractDataImporter" -Dexec.classpathScope="test"`
 
 1. Access the application at [http://localhost:8080/index.html](http://localhost:8080/index.html) and [http://localhost:8080/admin.html](http://localhost:8080/admin.html)
 
