@@ -17,11 +17,6 @@ In order to build and run the example application you need:
 ###Application use cases
 The application is a small bookstore where customers can buy books. There is also an admin interface where the owner of the bookstore can 'activate' orders and view the events in the application.
 
-Below follows a short description of each use case:
-- [Adding items to cart](Adding-Items-To-Cart)
-- [Provide order shipment details](Provide-Order-Shipment-Details)
-- [Changing book prices](Changing-Book-Prices)
-
 ###Getting Started
 1. Clone the repository
 
