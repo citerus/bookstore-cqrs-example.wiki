@@ -1,4 +1,4 @@
-Here are some findings from the upgrade initiative, in order of appearance :-)
+Here are some findings from the upgrade initiative, in order of appearance 🙂
 
 ## 2017-12-29
 ### Does not compile using Java 9
