@@ -7,7 +7,7 @@ Does not compile per default using Java 9. This seems to be caused JAXB files no
 Solutions for now: use Java 1.8.
 
 ## 2018-02-20
-### Contexts:
-* `OrderService:8080` the main CQRS demo context for order management.
-* `ProductCatalog:8090` product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with `TestProductDataImporter` and `test-products.json`
+### Contexts
+* `[Order Service](https://github.com/citerus/bookstore-cqrs-example/tree/master/order-context-parent)` the main CQRS demo context for order management.
+* `[Product Catalog](https://github.com/citerus/bookstore-cqrs-example/tree/master/product-catalog-context):8090` product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with `TestProductDataImporter` and `test-products.json`
 * `ShoppingService` maintains a persistent carts for the client, mapped using a cart identifier stored as a cookie wit the client.
