@@ -5,3 +5,9 @@ Here are some findings from the upgrade initiative, in order of appearance 🙂
 Does not compile per default using Java 9. This seems to be caused JAXB files not being present in the java.se module but rather in the java.ee module, which is not loaded by default: https://stackoverflow.com/questions/43574426/how-to-resolve-java-lang-noclassdeffounderror-javax-xml-bind-jaxbexception-in-j
 
 Solutions for now: use Java 1.8.
+
+## 2018-02-20
+### Contexts:
+* `OrderService:8080` the main CQRS demo context for order management.
+* `ProductCatalog:8090` product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with `TestProductDataImporter` and `test-products.json`
+* `ShoppingService` maintains a persistent carts for the client, mapped using a cart identifier stored as a cookie wit the client.
