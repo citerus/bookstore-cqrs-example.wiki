@@ -8,6 +8,6 @@ Solutions for now: use Java 1.8.
 
 ## 2018-02-20
 ### Contexts
-* [Order Service](https://github.com/citerus/bookstore-cqrs-example/tree/master/order-context-parent) the main CQRS demo context for order management.
-* `[Product Catalog](https://github.com/citerus/bookstore-cqrs-example/tree/master/product-catalog-context):8090` product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with `TestProductDataImporter` and `test-products.json`
+* [Order Service](https://github.com/citerus/bookstore-cqrs-example/tree/master/order-context-parent):0870 the main CQRS demo context for order management.
+* [Product Catalog](https://github.com/citerus/bookstore-cqrs-example/tree/master/product-catalog-context):8090 product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with [TestProductDataImporter](https://github.com/citerus/bookstore-cqrs-example/blob/master/product-catalog-context/src/test/java/se/citerus/cqrs/bookstore/productcatalog/resource/ProductResourceTest.java) and (test-products.json)[https://github.com/citerus/bookstore-cqrs-example/blob/master/product-catalog-context/src/test/resources/test-products.json]
 * `ShoppingService` maintains a persistent carts for the client, mapped using a cart identifier stored as a cookie wit the client.
