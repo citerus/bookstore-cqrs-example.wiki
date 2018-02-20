@@ -7,7 +7,14 @@ Does not compile per default using Java 9. This seems to be caused JAXB files no
 Solutions for now: use Java 1.8.
 
 ## 2018-02-20
-### Contexts
-* [Order Service](https://github.com/citerus/bookstore-cqrs-example/tree/master/order-context-parent):0870 the main CQRS demo context for order management.
-* [Product Catalog](https://github.com/citerus/bookstore-cqrs-example/tree/master/product-catalog-context):8090 product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with [TestProductDataImporter](https://github.com/citerus/bookstore-cqrs-example/blob/master/product-catalog-context/src/test/java/se/citerus/cqrs/bookstore/productcatalog/resource/ProductResourceTest.java) and [test-products.json](https://github.com/citerus/bookstore-cqrs-example/blob/master/product-catalog-context/src/test/resources/test-products.json)
-* [Shopping Service](https://github.com/citerus/bookstore-cqrs-example/tree/master/shopping-context) maintains a memory persistent carts for the client, mapped using a cart identifier stored as a cookie wit the client.
+### Modules
+* [Order Service Context](https://github.com/citerus/bookstore-cqrs-example/tree/master/order-context-parent):8070 the main CQRS demo context for order management.
+** Eventbus contract
+** Order Application
+** Order Command
+** Order Query
+** Publisher Contract Command
+** Sagas
+
+* [Product Catalog Context](https://github.com/citerus/bookstore-cqrs-example/tree/master/product-catalog-context):8090 product catalog, simple CRUD service to hold a list of products (books). Initiated on startup with [TestProductDataImporter](https://github.com/citerus/bookstore-cqrs-example/blob/master/product-catalog-context/src/test/java/se/citerus/cqrs/bookstore/productcatalog/resource/ProductResourceTest.java) and [test-products.json](https://github.com/citerus/bookstore-cqrs-example/blob/master/product-catalog-context/src/test/resources/test-products.json)
+* [Shopping Service Context](https://github.com/citerus/bookstore-cqrs-example/tree/master/shopping-context):8080 maintains a memory persistent carts for the client, mapped using a cart identifier stored as a cookie wit the client.
